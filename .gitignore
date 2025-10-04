@@ -1,0 +1,17 @@
+# Ignore IntelliJ project files
+*.iml
+.idea/
+
+# Ignore logs
+*.log
+
+# Ignore OS generated files
+.DS_Store
+Thumbs.db
+
+# Ignore compiled files
+*.class
+
+# Ignore directories
+out/
+target/
